@@ -362,6 +362,25 @@ img[src$="thinking-face-dark.svg"] {
   content: url("../images/thinking-face-dark.svg");
 }
 
+.thinking-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin: 2.5rem 0;
+}
+
+.thinking-text {
+  min-width: 0;
+}
+
+.thinking-text> :first-child {
+  margin-top: 0;
+}
+
+.thinking-text> :last-child {
+  margin-bottom: 0;
+}
+
 html[data-theme="light"] img[src$="thinking-face-dark.svg"] {
   content: url("../images/thinking-face-light.svg");
 }
