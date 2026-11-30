@@ -15,5 +15,5 @@ cover_attribution: ""
 My introduction to Greek philosophers was in high school when I first came across Aristotle. Since then, I have had an interest in [Philosophy](map-philosophy.md). After a recommendation from a teacher, I started reading Sophie's World as an introduction to philosophy and specifically Western philosophy. These are some [notes](how-i-take-notes.md) I took while reading the book.
 
 {{< thinking >}}
-What if the questions matter more than the answers—and what if the act of questioning changes the person who asks them?
+What if the questions matter more than the answers and what if the act of questioning changes the person who asks them?
 {{< /thinking >}}
