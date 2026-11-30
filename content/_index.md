@@ -10,5 +10,4 @@ You can fine more about this website [here](about.md).
 
 ## Currently reading
 
-- Elements by Euclid
 - Sophie's World by Jostein Gaarder
