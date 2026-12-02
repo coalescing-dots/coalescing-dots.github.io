@@ -3,7 +3,7 @@ type: dots
 url: /dots/sanatan-dharma/
 title: "Sanatan Dharma / Hindu Philosophy"
 date: 2026-11-15
-draft: false
+draft: true
 map: true
 ---
 
