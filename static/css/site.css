@@ -46,13 +46,20 @@ html[data-theme="light"] {
 }
 
 body {
+  display: flex;
+  flex-direction: column;
   font-family: sans-serif;
   width: calc(100% - 2rem);
   max-width: 750px;
   margin: clamp(1rem, 5vw, 2.5rem) auto;
+  min-height: calc(100vh - 2 * clamp(1rem, 5vw, 2.5rem));
   line-height: 1.6;
   background-color: var(--page-background);
   color: var(--text-color);
+}
+
+main {
+  flex: 1;
 }
 
 nav {
@@ -253,6 +260,7 @@ a:hover {
   margin-top: 40px;
   padding-top: 16px;
   border-top: 2px solid var(--accent-color);
+  font-size: 0.9rem;
 }
 
 .blinking-cursor {
@@ -277,6 +285,7 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  margin-top: 2rem;
 }
 
 .web-badge {
@@ -389,6 +398,7 @@ html[data-theme="light"] img[src$="thinking-face-dark.svg"] {
   body {
     width: calc(100% - 1.5rem);
     margin-block: 1rem;
+    min-height: calc(100vh - 2rem);
   }
 
   nav {
