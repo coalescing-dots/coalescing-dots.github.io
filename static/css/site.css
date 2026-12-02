@@ -154,6 +154,12 @@ code {
   border-radius: 3px;
 }
 
+mark {
+  background-color: var(--code-color);
+  color: var(--page-background);
+  padding: 0.1em 0.25em;
+}
+
 pre code {
   padding: 0;
   background: none;
@@ -260,7 +266,7 @@ a:hover {
   margin-top: 40px;
   padding-top: 16px;
   border-top: 2px solid var(--accent-color);
-  font-size: 0.9rem;
+  font-size: 0.8rem;
 }
 
 .blinking-cursor {
