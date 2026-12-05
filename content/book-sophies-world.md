@@ -2,7 +2,7 @@
 type: books
 url: /books/sophies-world/
 date: "2026-11-09"
-draft: false
+draft: true
 title: "Sophie's World"
 book_author: Jostein Gaarder
 rating: ""
