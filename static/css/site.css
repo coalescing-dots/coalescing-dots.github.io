@@ -186,7 +186,7 @@ small {
 
 a {
   color: var(--link-color);
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 a:hover {
@@ -267,6 +267,13 @@ a:hover {
   padding-top: 16px;
   border-top: 2px solid var(--accent-color);
   font-size: 0.8rem;
+}
+
+.page-meta {
+  color: rgb(138, 169, 181) !important;
+  margin: 1.5rem 0 0;
+  padding-top: 0.75rem;
+  font-size: 0.7rem;
 }
 
 .blinking-cursor {
