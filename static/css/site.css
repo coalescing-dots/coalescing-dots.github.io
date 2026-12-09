@@ -269,6 +269,13 @@ a:hover {
   font-size: 0.8rem;
 }
 
+.page-meta {
+  color: rgb(138, 169, 181) !important;
+  margin: 1.5rem 0 0;
+  padding-top: 0.75rem;
+  font-size: 0.7rem;
+}
+
 .blinking-cursor {
   display: inline-block;
   color: var(--muted-color);
