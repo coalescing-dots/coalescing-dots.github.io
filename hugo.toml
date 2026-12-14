@@ -1,0 +1,13 @@
+baseURL = 'https://coalescing-dots.github.io/'
+locale = 'en-au'
+title = 'Coalescing Dots'
+enableGitInfo = true
+disableHugoGeneratorInject = true
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
+  filename = "sitemap.xml"
