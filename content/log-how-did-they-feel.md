@@ -1,6 +1,6 @@
 ---
 type: log
-url: /log/2026-11-10/
+url: /log/how-did-they-feel/
 date: "2026-11-10T20:02:59+11:00"
 draft: false
 title: "How did they feel?"

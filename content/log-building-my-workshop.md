@@ -1,6 +1,6 @@
 ---
 type: log
-url: /log/2026-10-28/
+url: /log/building-my-workshop/
 date: "2026-10-28T20:55:50+11:00"
 draft: false
 title: Building My Workshop

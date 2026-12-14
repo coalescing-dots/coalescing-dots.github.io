@@ -1,6 +1,6 @@
 ---
 type: log
-url: /log/2026-11-05/
+url: /log/reading-sophies-world/
 date: "2026-11-05T20:47:55+11:00"
 draft: false
 title: "Reading Sophie's World"

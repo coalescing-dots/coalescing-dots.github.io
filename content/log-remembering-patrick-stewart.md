@@ -1,6 +1,6 @@
 ---
 type: log
-url: /log/2026-10-30-patrick-stewart/
+url: /log/remembering-patrick-stewart/
 date: "2026-10-30T12:28:02+11:00"
 draft: false
 title: Remembering Patrick Stewart
