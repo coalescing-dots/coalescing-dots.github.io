@@ -1,5 +1,8 @@
 {{ define "main" }}
 <h1>{{ .Title }}</h1>
 {{ .Content }}
+{{ if .Param "tags" }}
 <h2>Tags</h2>
-{{ partial "tags.html" .}} {{ end }}
+{{ partial "tags.html" .}}
+{{ end }}
+{{ end }}
