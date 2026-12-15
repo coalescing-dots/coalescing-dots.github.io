@@ -4,7 +4,7 @@ layout: category-list
 title: Books
 ---
 
-Pick up a book. Any book. Read a few pages. If you don't enjoy reading it then put it away and have no regret. If you like it then stay with it. Some books could be interesting stories, and some may teach you something new.
+Pick up a book, any book. Read a few pages. If you don't enjoy reading it then put it away and have no regret. If you like it then stay with it. Some books could be interesting stories, and some may teach you something new.
 
 Do this day after day.
 
