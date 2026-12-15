@@ -11,3 +11,4 @@ You can fine more about this website [here](about.md).
 ## Currently reading
 
 - Sophie's World by Jostein Gaarder
+- The Power of Unwavering Focus
