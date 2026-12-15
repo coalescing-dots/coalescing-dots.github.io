@@ -6,4 +6,4 @@ draft: false
 title: "Reading Sophie's World"
 ---
 
-These days I am enjoying reading an excellent book called Sophie's World by Jostein Gaarder. The book is one of the best introductions to Western Philosophy. It is a novel in which the main character Sophie a teenager who receives letters from a stranger and it starts a wonderful journey of discovering philosophy.
+These days I am enjoying reading an excellent book called [Sophie's World](https://www.goodreads.com/en/book/show/10959.Sophie_s_World) by Jostein Gaarder. The book is one of the best introductions to Western Philosophy. It is a novel in which the main character Sophie a teenager who receives letters from a stranger and it starts a wonderful journey of discovering philosophy.
