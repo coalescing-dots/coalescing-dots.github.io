@@ -38,5 +38,6 @@ This list is more important that the list of books I have read. In these, there 
 - [Debt: The First 5,000 Years](https://www.goodreads.com/en/book/show/6617037-debt)
 - [The Color of Law: A Forgotten History of How Our Government Segregated America](https://www.goodreads.com/book/show/32191706-the-color-of-law)
 - [Pathogenesis: A History of the World in Eight Plagues](https://www.goodreads.com/en/book/show/61327450-pathogenesis)
+- [We Were Burning: Japanese Entrepreneurs And The Forging Of The Electronic Age](https://www.goodreads.com/en/book/show/2135359.We_Were_Burning)
 
 ### Books I have read or currently reading

@@ -1,6 +1,6 @@
 :root {
   color-scheme: dark;
-  font-size: 105%;
+  font-size: 115%;
   --page-background: #000000;
   --text-color: #ffaa33;
   --accent-color: #ff6600;
@@ -48,12 +48,12 @@ html[data-theme="light"] {
 body {
   display: flex;
   flex-direction: column;
-  font-family: sans-serif;
+  font-family: newsreaderText, newsreaderText Fallback, georgia, serif, sans-serif;
   width: calc(100% - 2rem);
   max-width: 750px;
   margin: clamp(1rem, 5vw, 2.5rem) auto;
   min-height: calc(100vh - 2 * clamp(1rem, 5vw, 2.5rem));
-  line-height: 1.6;
+  line-height: 1.8;
   background-color: var(--page-background);
   color: var(--text-color);
 }
@@ -109,6 +109,7 @@ html[data-theme="light"] .theme-icon-sun {
 nav a {
   white-space: nowrap;
   text-decoration: none;
+  font-family: sans-serif;
   color: var(--link-color);
   font-weight: bold;
   text-transform: uppercase;
