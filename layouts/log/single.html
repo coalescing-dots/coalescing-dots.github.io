@@ -1,0 +1,9 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<p><small><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></small></p>
+{{ .Content }}
+{{ if .Param "tags" }}
+<h2>Tags</h2>
+{{ partial "tags.html" .}}
+{{ end }}
+{{ end }}
