@@ -147,6 +147,28 @@ pre {
   overflow-x: auto;
 }
 
+blockquote {
+  margin: 2rem 0;
+  padding: 1rem 1.5rem;
+  border-left: 4px solid var(--muted-color);
+  border-radius: 0 6px 6px 0;
+  background: var(--surface-color);
+}
+
+blockquote p:first-child {
+  margin-top: 0;
+  font-size: 1.1em;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+blockquote p:last-child {
+  margin: 1rem 0 0;
+  color: var(--muted-color);
+  font-size: 0.9em;
+  text-align: right;
+}
+
 code {
   font-family: monospace;
   background: var(--surface-color);
