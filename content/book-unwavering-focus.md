@@ -12,10 +12,12 @@ cover_attribution: ""
 
 I found [Dandapani](https://dandapani.org/) through one of his [TED talk](https://www.youtube.com/watch?v=4O2JK_94g3Y). The talk was about focus which is a topic close to my heart. I have always had a personal struggle with focus. In my school days, I always found myself day dreaming in class. This had an effect on my grades. I never quite figured out what some other students got naturally.
 
-Over the years, I applied many techniques and got better at maintaining focus. One of the impetus was my work as a programmer which often demanded high level of concentration. It is nowhere near the level of Warren Buffett or Bill Gates but it has significantly improved compared to my school days.
+Over the years, I have applied many techniques and got better at maintaining focus. One of the impetus was my work as a programmer which often demanded high levels of concentration. My ability to focus is nowhere near the level of Warren Buffett or Bill Gates but it has significantly improved when compared to my school days.
 
-After watching the TED talk, I thought that the book could be worth reading to gain more understanding of focus.
+After watching the TED talk, I thought that the book could be worth reading to gain more understanding about focus.
 
 Dandapani makes a distinction between Mind and Awareness. It is important to commit to this vocabulary and his definitions. Rest of the content relies heavily on the concept of mind and awareness. Miss this and you miss a lot in the book.
 
 The book starts with going into why focus is important. I think that the reasons can be different for everyone.
+
+He demonstrates how awareness moves around by using a simple exercise which takes only few minutes. I did it twice and then created a version of my own exercise to further solidify the understanding. It was like a epiphany. I never gave much thought to how easy it is for the awareness to wander. Before reading the book, I would have said, mind to wander, but now I know the difference.
