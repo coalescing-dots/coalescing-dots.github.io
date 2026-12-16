@@ -1,6 +1,6 @@
 ---
 type: dots
-url: /how-i-take-notes/
+url: /dots/how-i-take-notes/
 date: "2026-11-15"
 draft: false
 title: "How I Take Notes"

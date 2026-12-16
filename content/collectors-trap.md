@@ -1,6 +1,6 @@
 ---
 type: dots
-url: /collectors-trap/
+url: /dots/collectors-trap/
 title: Collector's Trap
 date: 2026-11-15
 draft: false
