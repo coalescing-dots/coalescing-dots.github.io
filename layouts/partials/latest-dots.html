@@ -1,0 +1,12 @@
+<h3>Latest dots</h3>
+<ul>
+  {{ $dots := where site.RegularPages "Type" "dots" }}
+  {{ $dots = where $dots "Params.map" "ne" true }}
+  {{ range first 10 $dots.ByDate.Reverse }}
+  <li>
+    <a href="{{ .RelPermalink }}"> {{ .Title }} </a>
+  </li>
+  {{ else }}
+  <li>No dots yet.</li>
+  {{ end }}
+</ul>
