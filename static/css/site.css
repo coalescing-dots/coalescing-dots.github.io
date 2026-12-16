@@ -180,6 +180,9 @@ h2,
 h3,
 h4 {
   color: var(--code-color);
+}
+
+h2 {
   border-bottom: 2px solid var(--accent-color);
   padding-bottom: 5px;
 }
