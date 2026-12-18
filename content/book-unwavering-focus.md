@@ -18,6 +18,8 @@ After watching the TED talk, I thought that the book could be worth reading to g
 
 Dandapani makes a distinction between Mind and Awareness. It is important to commit to this vocabulary and his definitions. Rest of the content relies heavily on the concept of mind and awareness. Miss this and you miss a lot in the book.
 
-The book starts with going into why focus is important. I think that the reasons can be different for everyone.
+The book starts by going into **why** focus is important. I think that the reasons can be different for everyone, and you have to have your own. 
 
 He demonstrates how awareness moves around by using a simple exercise which takes only few minutes. I did it twice and then created a version of my own exercise to further solidify the understanding. It was like a epiphany. I never gave much thought to how easy it is for the awareness to wander. Before reading the book, I would have said, mind to wander, but now I know the difference.
+
+The chapters on concentration were some of the best. Dandapani creates sticky definitions which are worth reading a few times. His explanation of concentration was highly valuable to me.
