@@ -2,9 +2,11 @@
 title: "Coalescing Dots"
 ---
 
-According to Oxford dictionary Coalescing means *coming or growing together to form a single larger group, substance or system*.
+According to Oxford dictionary Coalescing means _coming or growing together to form a single larger group, substance or system_.
 
-Dots is a word I use for ideas, thoughts, notes etc.
+Dot is a word I use for ideas, thoughts, notes etc.
+
+In a nutshell this website is about connecting the dots.
 
 Welcome to Coalescing Dots!
 
