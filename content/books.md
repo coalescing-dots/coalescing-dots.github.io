@@ -14,7 +14,7 @@ Welcome to awareness.
 
 ### My Rating System
 
-I use a 7 start rating system. I am still working on the details of the system but until then, this is the gist of it.
+I use a 7 start rating system. I am aware that the universe has adjusted to a 5 star rating system for everything, but it just does not work for me. I am still refining this system, but until then, this is the gist of it.
 
 <span class="book-rating">★★★★★★★</span> Life changing. The book gave me a new way of thinking
 
