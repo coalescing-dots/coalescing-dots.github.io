@@ -2,6 +2,7 @@
 type: books
 url: /books/the-power-of-unwavering-focus/
 date: "2026-11-09"
+date_read: "2026-12-23"
 draft: false
 title: "The Power of Unwavering Focus"
 book_author: Dandapani
