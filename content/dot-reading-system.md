@@ -6,7 +6,7 @@ draft: false
 title: "My Reading System"
 ---
 
-This is my reading system. It has come together organically over the years.
+This is my reading system.
 
 ## Reading multiple books
 
@@ -14,7 +14,7 @@ I always like to read multiple books simultaneously. There is always a biography
 
 ### Biography
 
-One of my role models Charlie Munger once said "make friends with eminent dead". I took his advice to heart and started reading biographies of mostly dead people. Although some of them are still around.
+One of my role models Charlie Munger once said "make friends with eminent dead". I took his advice to heart and started reading biographies of mostly dead people. Some of them are still around though.
 
 > Make friends with eminent dead.
 >
@@ -22,12 +22,12 @@ One of my role models Charlie Munger once said "make friends with eminent dead".
 
 ### Deep Read
 
-These are the books that are to be read at snail's pace. They are not page turners. Think In Search Of Lost Time, Elements by Euclid
+These are the books that are to be read at snail's pace. They are not page turners and they take a long, a very long time to read. I usually get through one or two deep reads in a year.
 
 ### Business, Investment, Finance and Markets
 
-These are topics close to my heart.
+These are the topics close to my heart. Ever since I was a teenager, I have been interested in Stocks and Businesses. Most of this interest developing by observing my dad talk about markets.
 
 ### Others
 
-Anything that does not belong in the categories above belongs here. It is not a misc but is often where I derive most of my insights. literature, psychology ...
+Anything that does not belong in the categories above belongs here. I must highlight that this is not a miscellaneous bucket. Books in this category are the once that give me most value per time spent reading.
