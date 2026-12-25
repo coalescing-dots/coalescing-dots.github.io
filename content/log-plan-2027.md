@@ -9,4 +9,6 @@ tags:
 
 My plan for 2027 is the same as my plan for all the previous years, which is to read and learn more.
 
-One addition I am thinking of making is to track my reading a bit better than the half-assed way I have been doing until now. The second is to read large books. I don't know why, but I have avoided getting into large works of fiction since last many years. For inspiration, I will just follow Nike's slogan "Just do it", and that should just about be enough.
+One change I am thinking of making is to track my reading a bit better than the half-assed way I have been doing until now. The second is to read large books. I don't know why, but I have avoided getting into large works of fiction since last many years. For inspiration, I will just follow Nike's slogan "Just do it", and that should just about be enough.
+
+I would also like to travel more.

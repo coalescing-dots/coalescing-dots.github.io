@@ -30,6 +30,6 @@ These are the topics close to my heart. Ever since I was a teenager, I have been
 
 ### Others
 
-Anything that does not belong in the categories above belongs here. I must highlight that this is not a miscellaneous bucket. Books in this category are the once that give me most value per time spent reading.
+Anything that does not belong in the categories above belongs here. I must highlight that this is not a miscellaneous bucket. Books in this category give me the most value per time spent reading.
 
 This is a system I loosely follow. So far it has worked well for me and I enjoy mixing things up when it comes to books.
