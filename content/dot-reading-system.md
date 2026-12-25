@@ -26,7 +26,7 @@ These are the books that are to be read at snail's pace. They are not page turne
 
 ### Business, Investment, Finance and Markets
 
-These are the topics close to my heart. Ever since I was a teenager, I have been interested in Stocks and Businesses. Most of this interest developing by observing my dad talk about markets.
+These are the topics close to my heart. Ever since I was a teenager, I have been interested in Stocks and Businesses.
 
 ### Others
 
