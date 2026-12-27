@@ -44,3 +44,6 @@ This list is more important that the list of books I have read. In these, there 
 - [Kafka on the Shore](https://www.goodreads.com/book/show/4929.Kafka_on_the_Shore)
 
 ### Books I have read or currently reading
+
+- [The Power of Unwavering Focus] — Dandapani(/books/the-power-of-unwavering-focus/)
+- [Think Again] — Adam Grant(/books/think-again/)
