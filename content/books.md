@@ -16,17 +16,17 @@ Welcome to awareness.
 
 I use a 7 start rating system. I am aware that the universe has adjusted to a 5 star rating system for everything, but I find it limiting. I am still refining this system, but until then, this is the gist of it.
 
-<span class="book-rating">★★★★★★★</span> Life changing. The book gave me a new way of thinking
+<span class="book-rating">★★★★★★★</span> Life changing, the book gave me a new way of thinking
 
-<span class="book-rating">★★★★★★</span>I learned something new and interesting
+<span class="book-rating">★★★★★★</span> I learned something new and interesting
 
 <span class="book-rating">★★★★★</span> Gave me insights I did not have
 
-<span class="book-rating">★★★★</span> I remain undecided if it was a good read or bad
+<span class="book-rating">★★★★</span> Worth reading, but nothing particularly memorable
 
-<span class="book-rating">★★★</span> Mediocre at best
+<span class="book-rating">★★★</span> Some redeeming qualities, but not worth recommending
 
-<span class="book-rating">★★</span> Started but could not finish it
+<span class="book-rating">★★</span> Not compelling enough to finish
 
 <span class="book-rating">★</span> To be placed in the garbage bin
 
