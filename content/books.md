@@ -40,6 +40,393 @@ I have a rudimentary [reading system](/dots/my-reading-system) which I try to fo
 
 This list is more important that the list of books I have read. In these, there could be ideas I don't know about yet.
 
+- [The 38 Letters from J.D. Rockefeller to His Son](https://www.goodreads.com/book/show/48749818) | John D. Rockefeller
+- [The 48 Laws of Power](https://www.goodreads.com/book/show/61737305) | Robert Greene
+- [The Accidental Billionaires](https://www.goodreads.com/book/show/56438605-the-accidental-billionaires) | Ben Mezrich
+- [The Adventures of Herbie Cohen](https://www.goodreads.com/book/show/58772758) | Rich Cohen
+- [Against the Odds](https://www.goodreads.com/book/show/86118.Against_the_Odds) | James Dyson
+- [The Alchemy of Air](https://www.goodreads.com/book/show/41449224-the-alchemy-of-air) | Thomas Hager
+- [Alexander the Great](https://www.goodreads.com/book/show/9415223) | Arrian, Plutarch, and Quintus Curtius Rufus
+- [Alfred Nobel](https://www.goodreads.com/book/show/20232444-alfred-nobel) | Kenne Fant
+- [Alibaba](https://www.goodreads.com/book/show/25817524-alibaba) | Duncan Clark
+- [All I Want to Know Is Where I’m Going to Die So I’ll Never Go There](https://www.goodreads.com/book/show/30113404) | Peter Bevelin
+- [The Almanack of Naval Ravikant](https://www.goodreads.com/book/show/216110597-the-almanack-of-naval-ravikant) | Naval Ravikant and Eric Jorgenson
+- [Am I Being Too Subtle?](https://www.goodreads.com/book/show/31544528) | Sam Zell
+- [Amazon Unbound](https://www.goodreads.com/book/show/58252193-amazon-unbound) | Brad Stone
+- [American Rascal](https://www.goodreads.com/book/show/59364081-american-rascal) | Greg Steinmetz
+- [An American Saga](https://www.goodreads.com/book/show/855778.An_American_saga) | Robert Daley
+- [Amp It Up](https://www.goodreads.com/book/show/61682441-amp-it-up) | Frank Slootman
+- [Anna](https://www.goodreads.com/book/show/123236615-anna) | Amy Odell
+- [Arnold](https://www.goodreads.com/book/show/133780507-arnold) | Arnold Schwarzenegger
+- [Arnold and Me](https://www.goodreads.com/book/show/20180884-arnold-and-me) | Barbara Outland Baker
+- [As I See it](https://www.goodreads.com/book/show/7086006-as-i-see-it) | J. Paul Getty
+- [Authentic](https://www.goodreads.com/book/show/57897103) | Paul Van Doren
+- [Autobiography of a Restless Mind](https://www.goodreads.com/book/show/40713457-autobiography-of-a-restless-mind) | Dee Hock
+- [The Autobiography of Andrew Carnegie](https://www.goodreads.com/book/show/226038623-the-autobiography-of-andrew-carnegie) | Andrew Carnegie
+- [The Autobiography of Benjamin Franklin](https://www.goodreads.com/book/show/45690955-the-autobiography-of-benjamin-franklin) | Benjamin Franklin
+- [The Barnstormer and the Lady](https://www.goodreads.com/book/show/9659798-the-barnstormer-and-the-lady) | Dennis Farney
+- [Barnum](https://www.goodreads.com/book/show/38532111-barnum) | Robert Wilson
+- [Becoming Dr. Seuss](https://www.goodreads.com/book/show/40410342) | Brian Jay Jones
+- [Becoming Steve Jobs](https://www.goodreads.com/book/show/25063838) | Brent Schlender and Rick Tetzeli
+- [Becoming Trader Joe](https://www.goodreads.com/book/show/55918690-becoming-trader-joe) | Joe Coulombe
+- [Benjamin Franklin](https://www.goodreads.com/book/show/764438.Benjamin_Franklin) | Walter Isaacson
+- [Berkshire Hathaway Letters to Shareholders](https://www.goodreads.com/book/show/26184661-berkshire-hathaway-letters-to-shareholders) | Warren Buffett
+- [Beyond Possible](https://www.goodreads.com/book/show/53290051-beyond-possible) | Nims Purja
+- [Big Brown](https://www.goodreads.com/book/show/10161280-big-brown) | Greg Niemann
+- [The Big Rich](https://www.goodreads.com/book/show/8896132) | Bryan Burrough
+- [The Big Score](https://www.goodreads.com/book/show/985695.Big_Score) | Jacquie McNish
+- [The Billionaire and the Mechanic](https://www.goodreads.com/book/show/16129299-the-billionaire-and-the-mechanic) | Julian Guthrie
+- [The Billionaire Who Wasn’t](https://www.goodreads.com/book/show/8991052) | Conor O’Clery
+- [Billy Durant](https://www.goodreads.com/book/show/512144) | Lawrence Gustin
+- [Billy Durant Creator of General Motors](https://www.goodreads.com/book/show/512144) | Lawrence Gustin
+- [Billy, Alfred, and General Motors](https://www.goodreads.com/book/show/24061731-billy-alfred-and-general-motors) | William Pelfrey
+- [Birdmen](https://www.goodreads.com/book/show/18310178-birdmen) | Lawrence Goldstone
+- [Black Titan](https://www.goodreads.com/book/show/18021895) | Carol Jenkins and Elizabeth Gardner Hines
+- [Blood and Thunder](https://www.goodreads.com/book/show/7546967) | Hampton Sides
+- [Blood Meridian](https://www.goodreads.com/book/show/7117831-blood-meridian) | Cormac McCarthy
+- [Bloomberg](https://www.goodreads.com/book/show/41157530-bloomberg-by-bloomberg) | Michael Bloomberg
+- [The Book of Elon](https://www.goodreads.com/book/show/246358670-the-book-of-elon) | Eric Jorgenson
+- [Bootstrapping](https://www.goodreads.com/book/show/1196997.Bootstrapping) | Thierry Bardini
+- [Born of This Land](https://www.goodreads.com/book/show/62897164-born-of-this-land) | Chung Ju-yung
+- [Born to Run](https://www.goodreads.com/book/show/29072594.Born_to_Run) | Bruce Springsteen
+- [Bound for Glory](https://www.goodreads.com/book/show/8874512-bound-for-glory) | Woody Guthrie
+- [Bourdain](https://www.goodreads.com/book/show/60095057-bourdain) | Laurie Woolever
+- [Bowerman and the Men of Oregon](https://www.goodreads.com/book/show/164231) | Kenny Moore
+- [The Box](https://www.goodreads.com/book/show/27318444.The_Box) | Marc Levinson
+- [Broken Genius](https://www.goodreads.com/book/show/6531916-broken-genius) | Joel Shurkin
+- [Buffett](https://www.goodreads.com/book/show/31952) | Roger Lowenstein
+- [Buffett and Munger Unscripted](https://www.goodreads.com/book/show/238303973-buffett-and-munger-unscripted) | Alex Morris
+- [The Bugatti Story](https://www.goodreads.com/book/show/128311006-the-bugatti-story) | L’Ebe Bugatti
+- [Build](https://www.goodreads.com/book/show/123217206) | Tony Fadell
+- [Built from Scratch](https://www.goodreads.com/book/show/134671007-built-from-scratch) | Bernie Marcus and Arthur Blank
+- [Cable Cowboy](https://www.goodreads.com/book/show/124007379) | Mark Robichaux
+- [Call Me Ted](https://www.goodreads.com/book/show/8154339-call-me-ted) | Ted Turner
+- [Can’t Hurt Me](https://www.goodreads.com/book/show/43160250-can-t-hurt-me) | David Goggins
+- [Carroll Shelby](https://www.goodreads.com/book/show/18667657) | Rinsey Mills
+- [Charles de Gaulle](https://www.goodreads.com/book/show/55409409-charles-de-gaulle) | Julian Jackson
+- [Charlie Munger](https://www.goodreads.com/book/show/26209408) | Tren Griffin
+- [The Chief](https://www.goodreads.com/book/show/21037453-the-chief) | David Nasaw
+- [Chronicles: Volume One](https://www.goodreads.com/book/show/864491.Chronicles) | Bob Dylan
+- [Churchill](https://www.goodreads.com/book/show/8378318-churchill) | Paul Johnson
+- [Cinema Speculation](https://www.goodreads.com/book/show/62114122-cinema-speculation) | Quentin Tarantino
+- [Coco Chanel](https://www.goodreads.com/book/show/9378546) | Justine Picardie
+- [Coco Chanel](https://www.goodreads.com/book/show/52391625) | Marcel Haedrich
+- [Confessions of an Advertising Man](https://www.goodreads.com/book/show/44895.Confessions_of_an_Advertising_Man) | David Ogilvy
+- [Conspiracy](https://www.goodreads.com/book/show/43695543-conspiracy) | Ryan Holiday
+- [Copy This!](https://www.goodreads.com/book/show/7362381-copy-this) | Paul Orfalea
+- [The Creative Act](https://www.goodreads.com/book/show/210572231-the-creative-act) | Rick Rubin
+- [Creative Capital](https://www.goodreads.com/book/show/3176553-creative-capital) | Spencer Ante
+- [Creative Selection](https://www.goodreads.com/book/show/40501533-creative-selection) | Ken Kocienda
+- [Creativity, Inc.](https://www.goodreads.com/book/show/219086931-creativity-inc) | Ed Catmull
+- [Creators](https://www.goodreads.com/book/show/7176036-creators) | Paul Johnson
+- [Damn Right](https://www.goodreads.com/book/show/732149.Damn_Right_) | Janet Lowe
+- [The Dao of Capital](https://www.goodreads.com/book/show/53254486-the-dao-of-capital) | Mark Spitznagel
+- [Dark Genius of Wall Street](https://www.goodreads.com/book/show/6592131-dark-genius-of-wall-street) | Edward J. Renehan Jr
+- [The Days of Duveen](https://www.goodreads.com/book/show/2478.Duveen) | S.N. Behrman
+- [Decoded](https://www.goodreads.com/book/show/8425806-decoded) | Jay Z
+- [Destiny of the Republic](https://www.goodreads.com/book/show/12392826-destiny-of-the-republic) | Candice Millard
+- [The Difference Between God and Larry Ellison](https://www.goodreads.com/book/show/4897852-the-difference-between-god-and-larry-ellison) | Mike Wilson
+- [Dior](https://www.goodreads.com/book/show/24945102) | Christian Dior
+- [Disney’s Land](https://www.goodreads.com/book/show/50892420) | Richard Snow
+- [Distant Force](https://www.goodreads.com/book/show/2342133.Distant_Force) | George A. Roberts
+- [The Dodge Brothers](https://www.goodreads.com/book/show/41766496-the-dodge-brothers---detroit-s-automotive-geniuses) | Charles Hyde
+- [The Dream Machine](https://www.goodreads.com/book/show/41431734) | M. Mitchell Waldrop
+- [The Dream of Solomeo](https://www.goodreads.com/book/show/60318306-the-dream-of-solomeo) | Brunello Cucinelli
+- [Driven](https://www.goodreads.com/book/show/12542187-driven) | Larry Miller
+- [Driven from Within](https://www.goodreads.com/book/show/48457.Driven_from_Within) | Michael Jordan and Mark Vancil
+- [Dynasties](https://www.goodreads.com/book/show/19075375-dynasties) | David Landes
+- [Edison](https://www.goodreads.com/book/show/749138.Edison) | Matthew Josephson
+- [Einstein](https://www.goodreads.com/book/show/2833659-einstein) | Walter Isaacson
+- [Elon Musk](https://www.goodreads.com/book/show/122765395.Elon_Musk) | Walter Isaacson
+- [Elon Musk](https://www.goodreads.com/book/show/95622880) | Ashlee Vance
+- [The Elon Musk Blog Series](https://www.goodreads.com/book/show/29437730-the-elon-musk-blog-series) | Tim Urban
+- [Empires of Light](https://www.goodreads.com/book/show/6344842) | Jill Jonnes
+- [Endless Frontier](https://www.goodreads.com/book/show/36634007-endless-frontier) | G. Pascal Zachary
+- [Endurance: Shackleton’s Incredible Voyage](https://www.goodreads.com/book/show/18210823) | Alfred Lansing
+- [Enough](https://www.goodreads.com/book/show/7638637-enough---true-measures-of-money-business-and-life) | John Bogle
+- [Enzo Ferrari](https://www.goodreads.com/book/show/195611408-enzo-ferrari) | Luca Dal Monte
+- [Enzo Ferrari](https://www.goodreads.com/book/show/60667366-enzo-ferrari) | Brock Yates
+- [The Essays of Warren Buffett](https://www.goodreads.com/book/show/12391417-essays-of-warren-buffett) | Warren Buffett and Lawrence Cunningham
+- [Estée](https://www.goodreads.com/book/show/1748531.Est_e) | Estée Lauder
+- [Estée Lauder](https://www.goodreads.com/book/show/1748531.Est_e) | Estée Lauder
+- [Eternal Pursuit of Unhappiness](https://www.goodreads.com/book/show/22925205-the-eternal-pursuit-of-unhappyness) | David Ogilvy and Ogivly & Mather
+- [The Everything Store](https://www.goodreads.com/book/show/55514576-the-everything-store) | Brad Stone
+- [Excellent Advice for Living](https://www.goodreads.com/book/show/221360238-excellent-advice-for-living) | Kevin Kelly
+- [Excelsior! The Amazing Life of Stan Lee](https://www.goodreads.com/book/show/6948476-excelsior) | Stan Lee and George Mair
+- [Explore/Create My Life in Pursuit of New Frontiers, Hidden Worlds, and the Creative Spark](https://www.goodreads.com/book/show/22328545) | Richard Garriott
+- [The Fast Times of Albert Champion](https://www.goodreads.com/search?q=The%20Fast%20Times%20of%20Albert%20Champion%20Peter%20Joffre%20Nye) | Peter Joffre Nye (Goodreads search; direct record not confirmed)
+- [The Father of Spin](https://www.goodreads.com/book/show/19675089-the-father-of-spin) | Larry Tye
+- [A Few Lessons for Investors and Managers from Warren Buffett](https://www.goodreads.com/book/show/20322188-a-few-lessons-for-investors-and-managers-from-warren-buffett) | Warren Buffett and Peter Bevelin
+- [Finding My Virginity](https://www.goodreads.com/book/show/50019157-finding-my-virginity) | Richard Branson
+- [Finding the Next Steve Jobs](https://www.goodreads.com/book/show/17863182-finding-the-next-steve-jobs) | Nolan Bushnell
+- [First a Dream](https://www.goodreads.com/book/show/944732.First_a_Dream) | Jim Clayton
+- [The First Tycoon](https://www.goodreads.com/book/show/131326569-the-first-tycoon) | TJ Stiles
+- [The Fish That Ate the Whale](https://www.goodreads.com/book/show/218454506-the-fish-that-ate-the-whale) | Rich Cohen
+- [The Forgotten Highlander](https://www.goodreads.com/book/show/9648843-the-forgotten-highlander) | Alistair Urquhart
+- [The Formula](https://www.goodreads.com/book/show/201499469-the-formula) | Joshua Robinson and Jonathan Clegg
+- [Fortune’s Formula](https://www.goodreads.com/book/show/135306832-fortune-s-formula) | William Poundstone
+- [Founder](https://www.goodreads.com/book/show/30525871-founder) | Amos Elon
+- [The Founders](https://www.goodreads.com/book/show/200348006-the-founders) | Jimmy Soni
+- [Four Seasons](https://www.goodreads.com/book/show/8441190-four-seasons) | Isadore Sharp
+- [Francis Ford Coppola](https://www.goodreads.com/book/show/505804.Francis_Ford_Coppola) | Michael Schumacher
+- [Franklin & Washington](https://www.goodreads.com/book/show/48812382-franklin-washington) | Edward Larson
+- [Freedom’s Forge](https://www.goodreads.com/book/show/20324018) | Arthur Herman
+- [Front Row](https://www.goodreads.com/book/show/7976911-front-row) | Jerry Oppenheimer
+- [Furthering a Fortune](https://www.goodreads.com/book/show/140221237-furthering-a-fortune) | Ulf Olsson
+- [The Futurist](https://www.goodreads.com/book/show/6566519-the-futurist) | Rebecca Keegan
+- [The Gambler](https://www.goodreads.com/book/show/37859687) | William C. Rempel
+- [The General and the Genius](https://www.goodreads.com/book/show/23258873-the-general-and-the-genius) | James Kunetka
+- [George Lucas](https://www.goodreads.com/book/show/29602285) | Brian Jay Jones
+- [George Washington](https://www.goodreads.com/book/show/9042669) | Ron Chernow
+- [Glock](https://www.goodreads.com/book/show/23928314-glock) | Paul Barrett
+- [Go Like Hell](https://www.goodreads.com/book/show/22645861) | A. J. Baime
+- [Going for Broke](https://www.goodreads.com/book/show/1354531.Going_for_Broke) | John Rothchild
+- [The Goodyear Story](https://www.goodreads.com/book/show/1461074.The_Goodyear_Story) | Richard Korman
+- [Grinding It Out](https://www.goodreads.com/book/show/144632967-grinding-it-out) | Ray Kroc
+- [Hackers and Painters](https://www.goodreads.com/book/show/18910786-hackers-and-painters) | Paul Graham
+- [Hard Drive](https://www.goodreads.com/book/show/1506743.Hard_Drive) | James Wallace and Jim Erickson
+- [The Hard Thing About Hard Things](https://www.goodreads.com/book/show/20657434-the-hard-thing-about-hard-things) | Ben Horowitz
+- [Hardball](https://www.goodreads.com/book/show/168086119-hardball-by-george-stalk-rob-lachenauer-john-butman-hardcover) | George Stalk and Rob Lachenauer
+- [Henry Clay Frick](https://www.goodreads.com/book/show/7776824) | Quentin Skrabec Jr
+- [Henry J. Kaiser](https://www.goodreads.com/book/show/15857716-henry-j-kaiser) | Mark Foster
+- [Herb’s Heroes](https://www.goodreads.com/book/show/122067160-herb-s-heroes) | David Sanders
+- [Hero of the Empire](https://www.goodreads.com/book/show/38657850) | Candice Millard
+- [Heroes](https://www.goodreads.com/book/show/564278.Heroes) | Paul Johnson
+- [Hershey](https://www.goodreads.com/book/show/101343.Hershey) | Michael D’Antonio
+- [Hess](https://www.goodreads.com/book/show/22337129-hess) | Tina Davis and Jessica Resnick-Ault
+- [Hetty](https://www.goodreads.com/book/show/11785953-hetty) | Charles Slack
+- [The Hiltons](https://www.goodreads.com/book/show/55356488-the-hiltons) | J. Randy Taraborrelli
+- [The Hitchhiker’s Guide to the Galaxy](https://www.goodreads.com/book/show/8706.The_Hitchhiker_s_Guide_to_the_Galaxy) | Douglas Adams
+- [Hollywood Rajah](https://www.goodreads.com/book/show/65038117) | Bosley Crowther
+- [Honda](https://www.goodreads.com/book/show/2156871.Honda) | Sol Sanders
+- [The Hour of Fate](https://www.goodreads.com/book/show/49235710-the-hour-of-fate) | Susan Berfield
+- [The House of Arnault](https://www.goodreads.com/search?q=The%20House%20of%20Arnault%20Brad%20Stone%20and%20Angelina%20Rascouet) | Brad Stone and Angelina Rascouet (Goodreads search; direct record not confirmed)
+- [The House of Morgan](https://www.goodreads.com/book/show/172792) | Ron Chernow
+- [The House of Rothschild](https://www.goodreads.com/book/show/18036375-the-house-of-rothschild) | Niall Ferguson
+- [How Brands Grow](https://www.goodreads.com/book/show/27991691-how-brands-grow) | Byron Sharp
+- [How Larry Gagosian Reshaped the Art World](https://www.goodreads.com/search?q=How%20Larry%20Gagosian%20Reshaped%20the%20Art%20World%20Patrick%20Radden%20Keefe) | Patrick Radden Keefe (Goodreads search; direct record not confirmed)
+- [How Tesla Will Change the World](https://www.goodreads.com/search?q=How%20Tesla%20Will%20Change%20the%20World%20Tim%20Urban) | Tim Urban (Goodreads search; direct record not confirmed)
+- [How to Be Rich](https://www.goodreads.com/book/show/616693.How_to_Be_Rich) | J. Paul Getty
+- [How to Do Great Work](https://www.goodreads.com/search?q=How%20to%20Do%20Great%20Work%20Paul%20Graham) | Paul Graham (Goodreads search; direct record not confirmed)
+- [How to Get Rich](https://www.goodreads.com/book/show/7504398-how-to-get-rich) | Felix Dennis
+- [How to Make a Few Billion Dollars](https://www.goodreads.com/book/show/199249408-how-to-make-a-few-billion-dollars) | Brad Jacobs
+- [How to Make a Few More Billion Dollars](https://www.goodreads.com/book/show/241841334) | Brad Jacobs
+- [How to Turn Down a Billion Dollars](https://www.goodreads.com/book/show/36597710) | Billy Gallagher
+- [The HP Way](https://www.goodreads.com/book/show/75056409-the-hp-way) | David Packard
+- [Hughes](https://www.goodreads.com/book/show/7242704-hughes) | Richard Hack
+- [I Invented the Modern Age](https://www.goodreads.com/book/show/62983745-i-invented-the-modern-age) | Richard Snow
+- [I Love Capitalism](https://www.goodreads.com/book/show/36739324-i-love-capitalism) | Ken Langone
+- [I, Steve](https://www.goodreads.com/book/show/13483320-i-steve) | George Beahm
+- [Idea Man](https://www.goodreads.com/book/show/10139649.Idea_Man) | Paul Allen
+- [In the Company of Giants](https://www.goodreads.com/book/show/3785100-in-the-company-of-giants) | Rama Dev Jager and Rafael Ortiz
+- [In-N-Out Burger](https://www.goodreads.com/book/show/22204664-in-n-out-burger) | Stacy Perman
+- [The Infinity Machine](https://www.goodreads.com/book/show/242260188-the-infinity-machine) | Sebastian Mallaby
+- [The Innovators](https://www.goodreads.com/book/show/22151300-the-innovators) | Walter Isaacson
+- [Insanely Simple](https://www.goodreads.com/book/show/19076007-insanely-simple) | Ken Segall
+- [Inside Steve’s Brain](https://www.goodreads.com/book/show/8163046-inside-steve-s-brain) | Leander Kahney
+- [Inside Steve’s Brian](https://www.goodreads.com/book/show/12371486) | Leander Kahney
+- [Insisting on the Impossible](https://www.goodreads.com/book/show/15255370-insisting-on-the-impossible) | Victor K. McElheny
+- [Instant](https://www.goodreads.com/book/show/18908002-instant) | Christopher Bonanos
+- [The Instant Image](https://www.goodreads.com/book/show/942684.The_Instant_Image) | Mark Olshaker
+- [Insull](https://www.goodreads.com/book/show/1143807.Insull) | Forrest McDonald
+- [The Intel Trinity](https://www.goodreads.com/book/show/32450214-the-intel-trinity) | Michael Malone
+- [Intellectuals](https://www.goodreads.com/book/show/7654639-intellectuals) | Paul Johnson
+- [Invent and Wander](https://www.goodreads.com/book/show/58481016-invent-and-wander) | Jeff Bezos
+- [Invention](https://www.goodreads.com/book/show/57624580-invention) | James Dyson
+- [The Invisible Billionaire: Daniel Ludwig](https://www.goodreads.com/book/show/2386773.The_Invisible_Billionaire) | Jerry Shields
+- [Iron Ambition](https://www.goodreads.com/book/show/40595691-iron-ambition) | Mike Tyson
+- [Isambard Kingdom Brunel](https://www.goodreads.com/book/show/1828514.Isambard_Kingdom_Brunel) | L.T.C. Rolt
+- [Jackie Cochran](https://www.goodreads.com/book/show/2152734.Jackie_Cochran) | Jackie Cochran
+- [James J. Hill](https://www.goodreads.com/search?q=James%20J.%20Hill%20Michael%20P.%20Malone) | Michael P. Malone (Goodreads search; direct record not confirmed)
+- [Jesus](https://www.goodreads.com/book/show/69628509-jesus) | Paul Johnson
+- [Jimmy Buffett](https://www.goodreads.com/book/show/30753734-jimmy-buffett) | Ryan White
+- [John D](https://www.goodreads.com/book/show/126953167-john-d-the-founding-father-of-the-rockefellers-by-david-freeman-hawke) | David Freeman Hawke
+- [Johnny Carson](https://www.goodreads.com/book/show/17912475-johnny-carson) | Henry Bushkin
+- [Jony Ive](https://www.goodreads.com/book/show/229516047-jony-ive) | Leander Kahney
+- [Just for Fun](https://www.goodreads.com/book/show/20560428-just-for-fun) | Linus Torvalds and David Diamond
+- [Kelly](https://www.goodreads.com/book/show/1949048.Kelly) | Kelly Johnson
+- [The King of Madison Avenue](https://www.goodreads.com/book/show/5686554-the-king-of-madison-avenue) | Kenneth Roman
+- [The King of Oil](https://www.goodreads.com/book/show/75197422-king-of-oil) | Daniel Ammann
+- [Land’s Polaroid](https://www.goodreads.com/book/show/375957.Land_s_Polaroid) | Peter C. Wensberg
+- [Last Train to Paradise](https://www.goodreads.com/book/show/10174422-last-train-to-paradise) | Les Standiford
+- [Leading by Design](https://www.goodreads.com/book/show/170099) | Ingvar Kamprad
+- [Leonardo da Vinci](https://www.goodreads.com/book/show/36427062-leonardo-da-vinci) | Walter Isaacson
+- [Leonardo Del Vecchio](https://www.goodreads.com/book/show/61135322-leonardo-del-vecchio) | Thomas Ebhardt
+- [Les Schwab: Pride in Performance](https://www.goodreads.com/book/show/587896) | Les Schwab
+- [The Lessons of History](https://www.goodreads.com/book/show/6940427) | Will and Ariel Durant
+- [Let My People Go Surfing](https://www.goodreads.com/book/show/17774338-let-my-people-go-surfing) | Yvon Chouinard
+- [Levi Strauss](https://www.goodreads.com/en/book/show/30026141-levi-strauss) | Lynn Downey
+- [Life of an American Workman](https://www.goodreads.com/book/show/13171458-life-of-an-american-workman) | Walter Chrysler
+- [Liftoff](https://www.goodreads.com/book/show/57556735-liftoff) | Eric Berger
+- [Lighting Out for the Territory](https://www.goodreads.com/book/show/7762276) | Roy Morris Jr
+- [Losing My Virginity](https://www.goodreads.com/book/show/10312170-losing-my-virginity) | Richard Branson
+- [Love, Lucy](https://www.goodreads.com/book/show/43561965-love-lucy) | Lucille Ball
+- [Luxury Strategy](https://www.goodreads.com/book/show/228142106-the-luxury-strategy) | Jean Noel Kapferer and Vincent Bastien
+- [Made in Japan](https://www.goodreads.com/book/show/20052573-made-in-japan) | Akio Morita
+- [Make Something Wonderful](https://www.goodreads.com/book/show/128533513.Make_Something_Wonderful) | Steve Jobs
+- [The Mamba Mentality: How I Play](https://www.goodreads.com/book/show/40230150-the-mamba-mentality) | Kobe Bryant
+- [The Man Behind the Microchip](https://www.goodreads.com/book/show/12277321-the-man-behind-the-microchip) | Leslie Berlin
+- [A Man for All Markets](https://www.goodreads.com/book/show/25733505) | Ed Thorp
+- [The Man Who Sold America](https://www.goodreads.com/book/show/13527100-the-man-who-sold-america) | Jeffrey L. Cruikshank and Arthur W. Schultz
+- [The Man Who Solved the Market](https://www.goodreads.com/book/show/60687331-the-man-who-solved-the-market) | Gregory Zuckerman
+- [Man’s Search for Meaning](https://www.goodreads.com/book/show/1044863.Man_s_Search_for_Meaning) | Viktor Frankl
+- [Mark](https://www.goodreads.com/search?q=Mark%20Jeremy%20Stern) | Jeremy Stern (Goodreads search; direct record not confirmed)
+- [The Master](https://www.goodreads.com/book/show/56222198-the-master) | Chris Clarey
+- [Master of Precision: Henry Leland](https://www.goodreads.com/book/show/3485680-master-of-precision) | Ottilie Leland and Minnie Dubbs Millbrook
+- [Masters of Doom](https://www.goodreads.com/book/show/6603887-masters-of-doom) | David Kushner
+- [The Match King](https://www.goodreads.com/book/show/6498124-the-match-king) | Frank Partnoy
+- [A Mathematician’s Apology](https://www.goodreads.com/book/show/29465724-a-mathematician-s-apology) | G.H. Hardy
+- [The Maverick and His Machine](https://www.goodreads.com/book/show/16769529-maverick-and-his-machine) | Kevin Maney
+- [Meet You in Hell](https://www.goodreads.com/book/show/10134127-meet-you-in-hell) | Les Standiford
+- [The Merchant Bankers](https://www.goodreads.com/book/show/19484223-the-merchant-bankers) | Joseph Wechsberg
+- [Michael Jordan](https://www.goodreads.com/book/show/30255610-michael-jordan) | Roland Lazenby
+- [Michele Ferrero](https://www.goodreads.com/book/show/208907482-michele-ferrero) | Salvatore Giannella
+- [Michelin](https://www.goodreads.com/search?q=Michelin%20Alain%20Jemain) | Alain Germain (Goodreads search; direct record not confirmed)
+- [The Michelin Men: Driving an Empire](https://www.goodreads.com/book/show/843562.The_Michelin_Men) | Herbert Lottman
+- [A Mind at Play](https://www.goodreads.com/book/show/37490022-mind-at-play) | Jimmy Soni and Rob Goodman
+- [The Mind of Napoleon](https://www.goodreads.com/book/show/162564389-the-mind-of-napoleon) | J. Christopher Herold
+- [Mind Your Own Business](https://www.goodreads.com/book/show/724895) | Sidney Harman
+- [Money Talks, Bullsh\*t Walks](https://www.goodreads.com/book/show/7305868-money-talks-bullsh-t-walks) | Ben Johnson
+- [Mornings on Horseback](https://www.goodreads.com/book/show/128837806-mornings-on-horseback) | David McCullough
+- [Moving the Mountain](https://www.goodreads.com/book/show/99196.Moving_The_Mountain) | Li Lu
+- [Mozart](https://www.goodreads.com/book/show/26484744-mozart) | Paul Johnson
+- [My Forty Years with Ford](https://www.goodreads.com/book/show/19432816-my-forty-years-with-ford) | Charles Sorensen
+- [My Life and Work](https://www.goodreads.com/book/show/49294757-my-life-and-work) | Henry Ford
+- [My Life in Advertising](https://www.goodreads.com/book/show/11094474-my-life-in-advertising) | Claude Hopkins
+- [My Life with Charlie Brown](https://www.goodreads.com/book/show/10050712-my-life-with-charlie-brown) | Charles Schulz
+- [My Turn](https://www.goodreads.com/book/show/29632213) | Johan Cruyff
+- [My Years with General Motors](https://www.goodreads.com/book/show/24715246-my-years-with-general-motors) | Alfred Sloan
+- [The Mythical Man-Month](https://www.goodreads.com/book/show/11650135-the-mythical-man-month) | Frederick Brooks
+- [Napoleon](https://www.goodreads.com/book/show/26261382-napoleon) | David Bell
+- [Napoleon and Modern War](https://www.goodreads.com/book/show/128507128-napoleon-and-modern-war) | Conrad H. Lanza
+- [The New New Thing](https://www.goodreads.com/book/show/162734447-the-new-new-thing) | Michael Lewis
+- [No Better Time](https://www.goodreads.com/book/show/17290786-no-better-time) | Molly Knight Raskin
+- [No More Champagne](https://www.goodreads.com/book/show/26618558-no-more-champagne) | David Lough
+- [The Nolan Variations](https://www.goodreads.com/book/show/53757884-the-nolan-variations) | Tom Shone
+- [Nuts!](https://www.goodreads.com/book/show/56457.Nuts_) | Kevin and Jackie Freiberg
+- [The Nvidia Way](https://www.goodreads.com/book/show/218319936-the-nvidia-way) | Tae Kim
+- [Ogilvy on Advertising](https://www.goodreads.com/book/show/6375045) | David Ogilvy
+- [On War](https://www.goodreads.com/book/show/2009860.On_War) | Carl von Clausewitz
+- [On Writing](https://www.goodreads.com/book/show/126452.On_Writing) | Stephen King
+- [Onassis](https://www.goodreads.com/book/show/228767792-onassis) | Frank Brady
+- [Onassis](https://www.goodreads.com/book/show/944562) | Willi Frischauer
+- [One from Many](https://www.goodreads.com/book/show/9171637-one-from-many) | Dee Hock
+- [Open](https://www.goodreads.com/book/show/6480781-open) | Andre Agassi
+- [The Operator](https://www.goodreads.com/book/show/127657104-the-operator) | Tom King
+- [The Outsiders](https://www.goodreads.com/book/show/22645922-the-outsiders) | William Thorndike
+- [Overdrive](https://www.goodreads.com/book/show/3773899-overdrive) | James Wallace
+- [Overnight Success](https://www.goodreads.com/book/show/453091.Overnight_Success) | Vance Trimble
+- [The Patriarch](https://www.goodreads.com/book/show/17707753-the-patriarch) | David Nasaw
+- [Personal History](https://www.goodreads.com/book/show/44672658) | Katherine Graham
+- [Pieces of the Action](https://www.goodreads.com/book/show/128369821-pieces-of-the-action) | Vannevar Bush
+- [A Pirate Looks at Fifty](https://www.goodreads.com/book/show/42839) | Jimmy Buffett
+- [Plagued by Fire](https://www.goodreads.com/book/show/43708881-plagued-by-fire) | Paul Hendrickson
+- [The Pmarca Blog Archive Ebook](https://www.goodreads.com/book/show/24929083-the-pmarca-blog-archives) | Marc Andreessen
+- [Poor Charlie’s Almanack](https://www.goodreads.com/book/show/944652.Poor_Charlie_s_Almanack) | Charlie Munger
+- [The Power of Fastenal People](https://www.goodreads.com/book/show/25533606-the-power-of-fastenal-people) | Robert Kierlin
+- [The Presentation Secrets of Steve Jobs](https://www.goodreads.com/book/show/8582697-the-presentation-secrets-of-steve-jobs) | Carmine Gallo
+- [Principles: Life and Work](https://www.goodreads.com/book/show/36196430-principles) | Ray Dalio
+- [Professional Amateur](https://www.goodreads.com/book/show/2417579.Professional_Amateur_The_Biography_Of_Charles_Franklin_Kettering) | Thomas Boyd
+- [The Professor, the Banker, and the Suicide King](https://www.goodreads.com/book/show/297764.The_Professor__the_Banker__and_the_Suicide_King_Inside_the_Richest_Poker_Game_of_All_Time) | Michael Craig
+- [Pulitzer](https://www.goodreads.com/book/show/7167490-pulitzer) | James McGrath Morris
+- [Ralph Lauren](https://www.goodreads.com/book/show/2278716) | Jeffrey Trachtenberg
+- [Random Reminiscences of Men and Events](https://www.goodreads.com/book/show/34425919-random-reminiscences-of-men-and-events) | John D. Rockefeller
+- [The Red Bull Story](https://www.goodreads.com/book/show/233863004-the-red-bull-story) | Wolfgang Fürweger
+- [Relentless](https://www.goodreads.com/book/show/19235685-relentless) | Tim Grover
+- [Reluctant Genius](https://www.goodreads.com/book/show/218308) | Charlotte Gray
+- [The Republic of Tea](https://www.goodreads.com/book/show/3503586) | Mel Ziegler, Patricia Ziegler and Bill Rosenzweig
+- [The Responsible Company](https://www.goodreads.com/book/show/50977041) | Yvon Chouinard and Vincent Stanley
+- [Return to the Little Kingdom](https://www.goodreads.com/book/show/7403269-return-to-the-little-kingdom) | Michael Moritz
+- [Revolver](https://www.goodreads.com/book/show/52754095-revolver) | Jim Rasenberger
+- [Richer, Wiser, Happier](https://www.goodreads.com/book/show/54303127) | William Green
+- [The Richest Man Who Ever Lived](https://www.goodreads.com/book/show/27276455-the-richest-man-who-ever-lived) | Greg Steinmetz
+- [The Richest Woman in America](https://www.goodreads.com/book/show/16156281-the-richest-woman-in-america) | Janet Wallach
+- [Rick Rubin: In the Studio](https://www.goodreads.com/book/show/35013415) | Jake Brown
+- [Risk Game](https://www.goodreads.com/book/show/222753459-risk-game) | Francis Greenburger
+- [Ritz and Escoffier](https://www.goodreads.com/book/show/35747538-ritz-and-escoffier) | Luke Barr
+- [The River of Doubt](https://www.goodreads.com/book/show/2928356.The_River_Of_Doubt) | Candice Millard
+- [Rocket Man](https://www.goodreads.com/book/show/181622198-rocket-man) | David A. Clary
+- [Roll the Calls](https://www.goodreads.com/book/show/246691789) | Ari Emanuel
+- [Rolls-Royce](https://www.goodreads.com/book/show/27227456-rolls-royce) | Peter Pugh
+- [Roots of Strategy](https://www.goodreads.com/book/show/926930.Roots_of_Strategy) | Thomas R. Phillips
+- [Routines and Orgies](https://www.goodreads.com/book/show/22173343) | Christopher Risso-Gill
+- [Runnin' Down a Dream](https://www.goodreads.com/book/show/249031034-runnin-down-a-dream) | Bill Gurley
+- [Sam Walton](https://www.goodreads.com/search?q=Sam%20Walton%20Vance%20Trimble) | Vance Trimble (Goodreads search; direct record not confirmed)
+- [Sam Walton: Made in America](https://www.goodreads.com/book/show/403106) | Sam Walton
+- [Samuel Bronfman](https://www.goodreads.com/book/show/326648.Samuel_Bronfman) | Michael R. Marrus
+- [Scientific Advertising](https://www.goodreads.com/book/show/11724465-scientific-advertising) | Claude Hopkins
+- [The Score Takes Care of Itself](https://www.goodreads.com/book/show/17764447-the-score-takes-care-of-itself) | Bill Walsh
+- [Screw It, Let’s Do It](https://www.goodreads.com/book/show/43198758-screw-it-let-s-do-it) | Richard Branson
+- [The Second World War](https://www.goodreads.com/book/show/54392762-the-second-world-war) | Winston Churchill
+- [Setting the Table](https://www.goodreads.com/book/show/194027437-setting-the-table) | Danny Meyer
+- [Shackleton](https://www.goodreads.com/book/show/58439408-shackleton) | Ranulph Fiennes
+- [Shantaram](https://www.goodreads.com/book/show/228378.Shantaram) | Gregory David Roberts
+- [Shoe Dog](https://www.goodreads.com/book/show/27274313-shoe-dog) | Phil Knight
+- [Showboat](https://www.goodreads.com/book/show/228897856-showboat) | Roland Lazenby
+- [Sid Meier’s Memoir!](https://www.goodreads.com/book/show/57252530-sid-meier-s-memoir) | Sid Meier
+- [A Small Difference](https://www.goodreads.com/book/show/15805479) | Raymond Plank
+- [Sneaker Wars](https://www.goodreads.com/book/show/7544419-sneaker-wars) | Barbara Smit
+- [The Snowball](https://www.goodreads.com/book/show/6262479-the-snowball) | Alice Schroeder
+- [Socrates](https://www.goodreads.com/book/show/229949131-socrates) | Paul Johnson
+- [Softwar](https://www.goodreads.com/book/show/281123.Softwar) | Matthew Symonds
+- [Sol Price](https://www.goodreads.com/book/show/17340514-sol-price) | Robert Price
+- [Source Code](https://www.goodreads.com/book/show/213034913.Source_Code_My_Beginnings) | Bill Gates
+- [The Space Barons](https://www.goodreads.com/book/show/52421157) | Christian Davenport
+- [The Splendid and the Vile](https://www.goodreads.com/book/show/51831153) | Erik Larson
+- [Starting at Zero](https://www.goodreads.com/book/show/17702289-starting-at-zero) | Jimi Hendrix
+- [Stay the Course](https://www.goodreads.com/book/show/40165421) | John C. Bogle
+- [Steve Jobs](https://www.goodreads.com/book/show/12983857-steve-jobs) | Walter Isaacson
+- [Steve Jobs & the NeXT Big Thing](https://www.goodreads.com/book/show/226316) | Randall Stross
+- [Steve Jobs in Exile](https://www.goodreads.com/book/show/240546131-steve-jobs-in-exile) | Geoffrey Cain
+- [Steven Spielberg](https://www.goodreads.com/book/show/11427220-steven-spielberg) | Joseph McBride
+- [The Story of Ferrari](https://www.goodreads.com/book/show/59798079-the-story-of-ferrari) | Stuart Codling
+- [A Success Story](https://www.goodreads.com/book/show/1748531) | Estee Lauder
+- [The Sugar King of Havana](https://www.goodreads.com/book/show/8509493) | John Paul Rathbone
+- [Surely You’re Joking, Mr. Feynman!"](https://www.goodreads.com/book/show/95850484-surely-you-re-joking-mr-feynman) | Richard Feynman
+- [Swimming Across](https://www.goodreads.com/book/show/39984887-swimming-across) | Andrew S. Grove
+- [The Tao of Charlie Munger](https://www.goodreads.com/book/show/30984374-tao-of-charlie-munger) | David Clark
+- [The Tao of Warren Buffett](https://www.goodreads.com/book/show/1406343.The_Tao_of_Warren_Buffett) | David Clark and Mary Buffett
+- [The Taste of Luxury](https://www.goodreads.com/book/show/343157.The_Taste_of_Luxury) | Nadege Forestier and Nazanine Ravai
+- [Team of Rivals](https://www.goodreads.com/book/show/140005693-team-of-rivals) | Doris Kearns Goodwin
+- [The Terrible Joys of Enzo Ferrari](https://www.goodreads.com/search?q=The%20Terrible%20Joys%20of%20Enzo%20Ferrari%20Winthrop%20Sargeant) | Winthrop Sargeant (Goodreads search; direct record not confirmed)
+- [This is Amancio Ortega](https://www.goodreads.com/book/show/17228695-the-man-from-zara) | Covadonga O’Shea
+- [Tiger Woods](https://www.goodreads.com/book/show/38096943) | Jeff Benedict and Armen Keteyian
+- [Time to Make the Donuts](https://www.goodreads.com/book/show/8635232) | William Rosenberg
+- [The Tinkerings of Robert Noyce](https://www.goodreads.com/search?q=The%20Tinkerings%20of%20Robert%20Noyce%20Tom%20Wolfe) | Tom Wolfe (Goodreads search; direct record not confirmed)
+- [Titan](https://www.goodreads.com/book/show/16123.Titan) | Ron Chernow
+- [To Pixar and Beyond](https://www.goodreads.com/book/show/229435523-to-pixar-and-beyond) | Lawrence Levy
+- [Today and Tomorrow](https://www.goodreads.com/book/show/14937585-today-and-tomorrow) | Henry Ford
+- [Total Recall](https://www.goodreads.com/book/show/57449318-total-recall) | Arnold Schwarzenegger
+- [Tribe of Mentors](https://www.goodreads.com/book/show/35443314) | Tim Ferriss
+- [A Triumph of Genius](https://www.goodreads.com/book/show/26458089-a-triumph-of-genius) | Ronald Fierstein
+- [A Truck Full of Money](https://www.goodreads.com/book/show/40204948-a-truck-full-of-money) | Tracy Kidder
+- [Tuxedo Park](https://www.goodreads.com/book/show/7015058) | Jennet Conant
+- [Tycoon’s War](https://www.goodreads.com/book/show/3269140) | Stephen Dando-Collins
+- [The Tycoons](https://www.goodreads.com/book/show/16127.The_Tycoons) | Charles R. Morris
+- [The Unpublished David Ogilvy](https://www.goodreads.com/book/show/44898.The_Unpublished_David_Ogilvy) | David Ogilvy
+- [Unstoppable](https://www.goodreads.com/book/show/56180841-unstoppable) | Joshua M. Greene
+- [The Vagabonds](https://www.goodreads.com/book/show/50076526-the-vagabonds) | Jeff Guinn
+- [Walt Disney](https://www.goodreads.com/book/show/56964549-walt-disney) | Neal Gabler
+- [Walt Disney](https://www.goodreads.com/book/show/36577198-walt-disney) | Bob Thomas
+- [What I Learned Before I Sold to Warren Buffett](https://www.goodreads.com/book/show/10938286-what-i-learned-before-i-sold-to-warren-buffett) | Barnett Helzberg Jr
+- [What I Talk About When I Talk About Running](https://www.goodreads.com/book/show/4352812-what-i-talk-about-when-i-talk-about-running) | Haruki Murakami
+- [When Money Was in Fashion](https://www.goodreads.com/book/show/7797954-when-money-was-in-fashion) | June Breton Fisher
+- [Who Is Michael Ovitz?](https://www.goodreads.com/book/show/41695858) | Michael Ovitz
+- [The Whole Story](https://www.goodreads.com/book/show/197510434-the-whole-story) | John Mackey
+- [Wild Company](https://www.goodreads.com/book/show/70933157-wild-company) | Mel and Patricia Ziegler
+- [Wildcatters](https://www.goodreads.com/book/show/2384844.Wildcatters) | Sally Helgesen
+- [The Wizard of Menlo Park](https://www.goodreads.com/book/show/147898190-the-wizard-of-menlo-park) | Randall Stross
+- [The Women of Berkshire Hathaway](https://www.goodreads.com/book/show/15754376-the-women-of-berkshire-hathaway) | Karen Linder
+- [Working](https://www.goodreads.com/book/show/51287883-working) | Robert Caro
+- [Working Backwards](https://www.goodreads.com/book/show/56945747-working-backwards) | Colin Bryar and Bill Carr
+- [The World Crisis](https://www.goodreads.com/book/show/128396364-the-world-crisis) | Winston Churchill
+- [The Wright Brothers](https://www.goodreads.com/book/show/54745280-the-wright-brothers) | David McCullough
+- [Writer, Sailor, Soldier, Spy](https://www.goodreads.com/book/show/35820352-writer-sailor-soldier-spy) | Nicholas Reynolds
+- [Yeager](https://www.goodreads.com/book/show/12457894-yeager) | General Chuck Yeager
+- [You Can Negotiate Anything](https://www.goodreads.com/book/show/403529) | Herb Cohen
+- [Young Titan](https://www.goodreads.com/book/show/199914537) | Michael Shelden
+- [Zeckendorf](https://www.goodreads.com/book/show/54703119-zeckendorf) | William Zeckendorf
+- [Zero to One](https://www.goodreads.com/book/show/23346490-zero-to-one) | Peter Thiel and Blake Masters
 - [The Design of Everyday Things](https://www.goodreads.com/en/book/show/840.The_Design_of_Everyday_Things)
 - [Debt: The First 5,000 Years](https://www.goodreads.com/en/book/show/6617037-debt)
 - [The Color of Law: A Forgotten History of How Our Government Segregated America](https://www.goodreads.com/book/show/32191706-the-color-of-law)

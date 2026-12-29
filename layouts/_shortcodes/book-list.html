@@ -2,9 +2,11 @@
   {{ range (where site.RegularPages "Type" "books").ByDate.Reverse }}
   <li>
     <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-    {{ with .Params.book_author }} — {{ . }}{{ end }}
-    {{ with .Params.rating }}
-    <span class="book-rating">{{ if findRE "^[0-9]+$" (printf "%v" .) }}{{ range seq (int .) }}★{{ end }}{{ else }}{{ . }}{{ end }}</span>
+    {{ with .Params.book_author }} | {{ . }}{{ end }} {{ with .Params.rating }}
+    <span class="book-rating"
+      >{{ if findRE "^[0-9]+$" (printf "%v" .) }}{{ range seq (int .) }}★{{ end
+      }}{{ else }}{{ . }}{{ end }}</span
+    >
     {{ else }}
     <span class="no-stars">No Stars yet</span>
     {{ end }}
