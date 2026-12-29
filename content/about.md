@@ -6,7 +6,7 @@ title: "About This Site"
 
 As someone who is not a digital native, I was around when there was no Internet. I was in high school when I started reading about this thing called Internet in Computer Magazines which at that time were printed on paper.
 
-This was just around the time when [World Wide Web](http://info.cern.ch/hypertext/WWW/TheProject.html) was created by [Tim Berners-Lee](https://www.w3.org/People/Berners-Lee/) and it was suppose to be this revolutionary thing which will allow the humanity to share all the knowledge. Sadly, it did not turn out that way and humanity was consumed with watching reels. But, I digress.
+This was just around the time when [World Wide Web](http://info.cern.ch/hypertext/WWW/TheProject.html) was created by [Tim Berners-Lee](https://www.w3.org/People/Berners-Lee/) and it was suppose to be this revolutionary thing which will allow the humanity to share all the knowledge. Sadly, it did not turn out that way and humanity was consumed with watching reels. But, that is a topic for another day.
 
 Since then (mid 90s), I have always had a website in some shape or form. I remember having a website on [Geocities](https://en.wikipedia.org/wiki/GeoCities), creating a website for programming and a few others. They have all gone to the recycle bin and I have changed my career from being a programmer to this other thing. But my passion for computers remains, so I created this website to record some of the things I find interesting and as a project which gives me the satisfaction of tinkering.
 
