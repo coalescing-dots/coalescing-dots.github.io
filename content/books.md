@@ -18,9 +18,9 @@ I use a 7 start rating system. I am aware that the universe has adjusted to a 5 
 
 <span class="book-rating">★★★★★★★</span> Life changing, the book gave me a new way of thinking
 
-<span class="book-rating">★★★★★★</span> I learned something new and interesting
+<span class="book-rating">★★★★★★</span> Significantly deepened my understanding
 
-<span class="book-rating">★★★★★</span> Gave me insights I did not have
+<span class="book-rating">★★★★★</span> Introduced me to valuable new ideas and insights
 
 <span class="book-rating">★★★★</span> An enjoyable read, but unlikely to leave a lasting impression
 
