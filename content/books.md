@@ -22,11 +22,11 @@ I use a 7 start rating system. I am aware that the universe has adjusted to a 5 
 
 <span class="book-rating">★★★★★</span> Gave me insights I did not have
 
-<span class="book-rating">★★★★</span> Worth reading, but nothing particularly memorable
+<span class="book-rating">★★★★</span> An enjoyable read, but unlikely to leave a lasting impression
 
-<span class="book-rating">★★★</span> Some redeeming qualities, but not worth recommending
+<span class="book-rating">★★★</span> I could have lived without reading it
 
-<span class="book-rating">★★</span> Not compelling enough to finish
+<span class="book-rating">★★</span> Life is too short to finish this book
 
 <span class="book-rating">★</span> To be placed in the garbage bin
 
@@ -36,5 +36,5 @@ I have a rudimentary [reading system](/dots/my-reading-system) which I try to fo
 
 {{< book-wishlist >}}
 
-This list is more important that the list of books I have read. In these, there could be ideas I don't know about yet.
+This list is more important that the list of books I have read. In these, there could be lessons I have not learned or ideas I don't know about yet.
 {{< /book-wishlist >}}
