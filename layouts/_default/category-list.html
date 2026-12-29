@@ -5,23 +5,7 @@
   {{ $type := .File.ContentBaseName }}
   {{ $pages := where site.RegularPages "Type" $type }}
 
-  {{ if eq $type "books" }}
-    <ul>
-      {{ range $pages.ByDate.Reverse }}
-        <li>
-          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-          {{ with .Params.book_author }} — {{ . }}{{ end }}
-          {{ with .Params.rating }}
-            <span class="book-rating">{{ if findRE "^[0-9]+$" (printf "%v" .) }}{{ range seq (int .) }}★{{ end }}{{ else }}{{ . }}{{ end }}</span>
-          {{ else }}
-            <span class="no-stars">No Stars yet</span>
-          {{ end }}
-        </li>
-      {{ else }}
-        <li>No book reviews yet.</li>
-      {{ end }}
-    </ul>
-  {{ else if eq $type "dots" }}
+  {{ if eq $type "dots" }}
     {{ $maps := where $pages.ByTitle "Params.map" true }}
     <section class="zettel-all-notes" aria-labelledby="maps-heading">
       <h2 id="maps-heading">Maps</h2>

@@ -32,6 +32,10 @@ I use a 7 start rating system. I am aware that the universe has adjusted to a 5 
 
 I have a rudimentary [reading system](/dots/my-reading-system) which I try to follow. Like everything else, it is also a work in progress.
 
+### Books I have read or currently reading
+
+{{< book-list >}}
+
 ### Books I want to read
 
 This list is more important that the list of books I have read. In these, there could be ideas I don't know about yet.
@@ -42,8 +46,3 @@ This list is more important that the list of books I have read. In these, there 
 - [Pathogenesis: A History of the World in Eight Plagues](https://www.goodreads.com/en/book/show/61327450-pathogenesis)
 - [We Were Burning: Japanese Entrepreneurs And The Forging Of The Electronic Age](https://www.goodreads.com/en/book/show/2135359.We_Were_Burning)
 - [Kafka on the Shore](https://www.goodreads.com/book/show/4929.Kafka_on_the_Shore)
-
-### Books I have read or currently reading
-
-- [The Power of Unwavering Focus] — Dandapani(/books/the-power-of-unwavering-focus/)
-- [Think Again] — Adam Grant(/books/think-again/)
