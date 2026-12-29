@@ -1,0 +1,10 @@
+<h3>Books I want to read ({{ len .Site.Data.booksToRead }})</h3>
+{{ .Inner | markdownify }}
+<ul>
+  {{ range .Site.Data.booksToRead }}
+  <li>
+    <a href="{{ .url }}">{{ .title }}</a>
+    {{ with .author }} | {{ . }}{{ end }}
+  </li>
+  {{ end }}
+</ul>

@@ -1,5 +1,7 @@
+{{ $books := where site.RegularPages "Type" "books" }}
+<h3>Books I have read or currently reading ({{ len $books }})</h3>
 <ul>
-  {{ range (where site.RegularPages "Type" "books").ByDate.Reverse }}
+  {{ range $books.ByDate.Reverse }}
   <li>
     <a href="{{ .RelPermalink }}">{{ .Title }}</a>
     {{ with .Params.book_author }} | {{ . }}{{ end }} {{ with .Params.rating }}
