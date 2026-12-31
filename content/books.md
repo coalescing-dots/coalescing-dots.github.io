@@ -8,7 +8,7 @@ Pick up a book, any book. Read a few pages. If you don't enjoy reading it, then 
 
 Do this day after day.
 
-After a year or so, you will see changes in yourself. You will meet this new person who thinks about the world and things in it with clarity and deeper understanding. The only downside is that the previous you will be gone forever, and no effort will bring him/her back.
+After a year or so, you will see some changes in yourself. You will meet this new person who thinks about the world and things in it with clarity and deeper understanding. The only downside is that the previous you will be gone forever, and no effort will bring him/her back.
 
 Welcome to awareness.
 
